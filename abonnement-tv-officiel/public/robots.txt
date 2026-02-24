@@ -1,0 +1,28 @@
+# Robots.txt pour enoavolley.fr
+# Site d'abonnements IPTV France
+
+User-agent: *
+Allow: /
+
+# Pages principales
+Allow: /abonnements
+Allow: /installation
+Allow: /test-gratuit
+Allow: /contact
+
+# Pages legales
+Allow: /mentions-legales
+Allow: /cgu
+Allow: /confidentialite
+Allow: /remboursement
+Allow: /dmca
+
+# Bloquer les chemins d'API et de checkout
+Disallow: /api/
+Disallow: /checkout
+
+# Sitemap
+Sitemap: https://enoavolley.fr/sitemap.xml
+
+# Delai entre les requetes (en secondes)
+Crawl-delay: 1

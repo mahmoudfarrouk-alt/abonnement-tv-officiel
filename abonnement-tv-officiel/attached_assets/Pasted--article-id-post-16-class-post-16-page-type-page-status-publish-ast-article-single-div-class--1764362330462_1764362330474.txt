@@ -1,0 +1,985 @@
+<article id="post-16" class="post-16 page type-page status-publish ast-article-single">
+<div class="entry-content clear">
+<div class="elementor elementor-16" data-elementor-type="wp-page" data-elementor-id="16" data-elementor-post-type="page">
+<div class="elementor-element elementor-element-dab8cc8 e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-parent" data-id="dab8cc8" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+<div class="e-con-inner">
+<div class="elementor-element elementor-element-e5790fc e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child" data-id="e5790fc" data-element_type="container">
+<div class="elementor-element elementor-element-473604f elementor-widget__width-initial elementor-widget-tablet_extra__width-inherit elementor-widget-mobile_extra__width-initial elementor-widget-mobile__width-initial elementor-widget elementor-widget-icon-box" data-id="473604f" data-element_type="widget" data-widget_type="icon-box.default">
+<div class="elementor-icon-box-wrapper">
+<div class="elementor-icon-box-content">
+<h1 class="elementor-icon-box-title"><span> iptv abonnement france​ </span></h1>
+<h1 class="elementor-icon-box-description">meilleur abonnement iptv France 2025 – Meilleur Service IPTV premium en France</h1>
+</div>
+</div>
+</div>
+<div class="elementor-element elementor-element-b457fa2 elementor-tablet-align-left elementor-mobile-align-center elementor-align-left elementor-invisible elementor-widget elementor-widget-button" data-id="b457fa2" data-element_type="widget" data-settings="{&quot;_animation&quot;:&quot;fadeInUp&quot;,&quot;_animation_delay&quot;:400}" data-widget_type="button.default"><a href="https://abonnements-iptv-france.fr/abonnement-iptv-france/" class="elementor-button elementor-button-link elementor-size-xl"> <span class="elementor-button-content-wrapper"> <span class="elementor-button-icon"> <i class="icon icon-cart11" aria-hidden="true"></i> </span> <span class="elementor-button-text">Acheter Maintenant votre meilleur IPTV.</span> </span> </a></div>
+</div>
+<div class="elementor-element elementor-element-d09ed04 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child" data-id="d09ed04" data-element_type="container">
+<div class="woocommerce elementor-element elementor-element-2ff50d1 elementor-arrows-position-outside elementor-widget-tablet_extra__width-initial elementor-pagination-type-bullets elementor-pagination-position-outside elementor-widget elementor-widget-loop-carousel" data-id="2ff50d1" data-element_type="widget" data-settings="{&quot;_skin&quot;:&quot;product&quot;,&quot;template_id&quot;:1426,&quot;slides_to_show&quot;:&quot;1&quot;,&quot;slides_to_show_tablet_extra&quot;:&quot;1&quot;,&quot;slides_to_show_tablet&quot;:&quot;1&quot;,&quot;slides_to_show_mobile_extra&quot;:&quot;1&quot;,&quot;slides_to_show_widescreen&quot;:&quot;3&quot;,&quot;slides_to_show_laptop&quot;:&quot;3&quot;,&quot;slides_to_show_mobile&quot;:&quot;1&quot;,&quot;slides_to_scroll&quot;:&quot;1&quot;,&quot;edit_handle_selector&quot;:&quot;.elementor-loop-container&quot;,&quot;autoplay&quot;:&quot;yes&quot;,&quot;autoplay_speed&quot;:5000,&quot;pause_on_hover&quot;:&quot;yes&quot;,&quot;pause_on_interaction&quot;:&quot;yes&quot;,&quot;infinite&quot;:&quot;yes&quot;,&quot;speed&quot;:500,&quot;offset_sides&quot;:&quot;none&quot;,&quot;arrows&quot;:&quot;yes&quot;,&quot;pagination&quot;:&quot;bullets&quot;,&quot;image_spacing_custom&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:10,&quot;sizes&quot;:[]},&quot;image_spacing_custom_widescreen&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;image_spacing_custom_laptop&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;image_spacing_custom_tablet_extra&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;image_spacing_custom_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;image_spacing_custom_mobile_extra&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;image_spacing_custom_mobile&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]}}" data-widget_type="loop-carousel.product">
+<div class="swiper elementor-loop-container elementor-grid" dir="ltr" role="list">
+<div class="swiper-wrapper" aria-live="off">
+<div class="elementor elementor-1426 swiper-slide e-loop-item e-loop-item-1405 post-1405 product type-product status-publish has-post-thumbnail product_cat-premium product_tag-abonnement-iptv-france-12-mois ast-article-single desktop-align-left tablet-align-left mobile-align-left first instock sale virtual purchasable product-type-simple" role="group" data-elementor-type="loop-item" data-elementor-id="1426" data-elementor-post-type="elementor_library" aria-roledescription="slide" data-custom-edit-handle="1">
+<div class="elementor-element elementor-element-b2fd46e e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-parent" data-id="b2fd46e" data-element_type="container">
+<div class="e-con-inner">
+<div class="elementor-element elementor-element-9e7cc4b elementor-widget elementor-widget-image" data-id="9e7cc4b" data-element_type="widget" data-widget_type="image.default"><a href="https://abonnements-iptv-france.fr/product/abonnement-iptv-france-12-mois/"> </a></div>
+<div class="elementor-element elementor-element-4dd967c e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child" data-id="4dd967c" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;,&quot;position&quot;:&quot;absolute&quot;}">
+<div class="elementor-element elementor-element-2f9ad22 elementor-widget elementor-widget-heading" data-id="2f9ad22" data-element_type="widget" data-widget_type="heading.default">
+<p class="elementor-heading-title elementor-size-default"><span class="woocommerce-Price-amount amount"><span class="woocommerce-Price-currencySymbol">€</span>64.99</span></p>
+</div>
+<div class="elementor-element elementor-element-5f5b4f8 elementor-widget elementor-widget-heading" data-id="5f5b4f8" data-element_type="widget" data-widget_type="heading.default">
+<p class="elementor-heading-title elementor-size-default"><span class="woocommerce-Price-amount amount"><span class="woocommerce-Price-currencySymbol">€</span>44.99</span></p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="elementor elementor-1426 swiper-slide e-loop-item e-loop-item-1408 post-1408 product type-product status-publish has-post-thumbnail product_cat-premium product_tag-abonnement-iptv-france-24-mois ast-article-single desktop-align-left tablet-align-left mobile-align-left  instock sale virtual purchasable product-type-simple" role="group" data-elementor-type="loop-item" data-elementor-id="1426" data-elementor-post-type="elementor_library" aria-roledescription="slide" data-custom-edit-handle="1">
+<div class="elementor-element elementor-element-b2fd46e e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-parent" data-id="b2fd46e" data-element_type="container">
+<div class="e-con-inner">
+<div class="elementor-element elementor-element-9e7cc4b elementor-widget elementor-widget-image" data-id="9e7cc4b" data-element_type="widget" data-widget_type="image.default"><a href="https://abonnements-iptv-france.fr/product/abonnement-iptv-france-24-mois/"> </a></div>
+<div class="elementor-element elementor-element-4dd967c e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child" data-id="4dd967c" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;,&quot;position&quot;:&quot;absolute&quot;}">
+<div class="elementor-element elementor-element-2f9ad22 elementor-widget elementor-widget-heading" data-id="2f9ad22" data-element_type="widget" data-widget_type="heading.default">
+<p class="elementor-heading-title elementor-size-default"><span class="woocommerce-Price-amount amount"><span class="woocommerce-Price-currencySymbol">€</span>89.99 pour un accès à un service IPTV fiable.</span></p>
+</div>
+<div class="elementor-element elementor-element-5f5b4f8 elementor-widget elementor-widget-heading" data-id="5f5b4f8" data-element_type="widget" data-widget_type="heading.default">
+<p class="elementor-heading-title elementor-size-default"><span class="woocommerce-Price-amount amount"><span class="woocommerce-Price-currencySymbol">€</span>64.99</span></p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="elementor elementor-1426 swiper-slide e-loop-item e-loop-item-1399 post-1399 product type-product status-publish has-post-thumbnail product_cat-premium product_tag-abonnement-iptv-france-3-mois ast-article-single desktop-align-left tablet-align-left mobile-align-left  instock sale virtual purchasable product-type-simple" role="group" data-elementor-type="loop-item" data-elementor-id="1426" data-elementor-post-type="elementor_library" aria-roledescription="slide" data-custom-edit-handle="1">
+<div class="elementor-element elementor-element-b2fd46e e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-parent" data-id="b2fd46e" data-element_type="container">
+<div class="e-con-inner">
+<div class="elementor-element elementor-element-9e7cc4b elementor-widget elementor-widget-image" data-id="9e7cc4b" data-element_type="widget" data-widget_type="image.default"><a href="https://abonnements-iptv-france.fr/product/abonnement-iptv-france-3-mois/"> </a></div>
+<div class="elementor-element elementor-element-4dd967c e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child" data-id="4dd967c" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;,&quot;position&quot;:&quot;absolute&quot;}">
+<div class="elementor-element elementor-element-2f9ad22 elementor-widget elementor-widget-heading" data-id="2f9ad22" data-element_type="widget" data-widget_type="heading.default">
+<p class="elementor-heading-title elementor-size-default"><span class="woocommerce-Price-amount amount"><span class="woocommerce-Price-currencySymbol">€</span>39.99</span></p>
+</div>
+<div class="elementor-element elementor-element-5f5b4f8 elementor-widget elementor-widget-heading" data-id="5f5b4f8" data-element_type="widget" data-widget_type="heading.default">
+<p class="elementor-heading-title elementor-size-default"><span class="woocommerce-Price-amount amount"><span class="woocommerce-Price-currencySymbol">€</span>22.99</span></p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="elementor elementor-1426 swiper-slide e-loop-item e-loop-item-1403 post-1403 product type-product status-publish has-post-thumbnail product_cat-premium product_tag-abonnement-iptv-france-6-mois ast-article-single desktop-align-left tablet-align-left mobile-align-left last instock sale virtual purchasable product-type-simple" role="group" data-elementor-type="loop-item" data-elementor-id="1426" data-elementor-post-type="elementor_library" aria-roledescription="slide" data-custom-edit-handle="1">
+<div class="elementor-element elementor-element-b2fd46e e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-parent" data-id="b2fd46e" data-element_type="container">
+<div class="e-con-inner">
+<div class="elementor-element elementor-element-9e7cc4b elementor-widget elementor-widget-image" data-id="9e7cc4b" data-element_type="widget" data-widget_type="image.default"><a href="https://abonnements-iptv-france.fr/product/abonnement-iptv-france-6-mois/"> </a></div>
+<div class="elementor-element elementor-element-4dd967c e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child" data-id="4dd967c" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;,&quot;position&quot;:&quot;absolute&quot;}">
+<div class="elementor-element elementor-element-2f9ad22 elementor-widget elementor-widget-heading" data-id="2f9ad22" data-element_type="widget" data-widget_type="heading.default">
+<p class="elementor-heading-title elementor-size-default"><span class="woocommerce-Price-amount amount"><span class="woocommerce-Price-currencySymbol">€</span>54.99</span></p>
+</div>
+<div class="elementor-element elementor-element-5f5b4f8 elementor-widget elementor-widget-heading" data-id="5f5b4f8" data-element_type="widget" data-widget_type="heading.default">
+<p class="elementor-heading-title elementor-size-default"><span class="woocommerce-Price-amount amount"><span class="woocommerce-Price-currencySymbol">€</span>34.99</span></p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="elementor-swiper-button elementor-swiper-button-prev" tabindex="0" role="button" aria-label="Previous"> </div>
+<div class="elementor-swiper-button elementor-swiper-button-next" tabindex="0" role="button" aria-label="Next"> </div>
+<div class="swiper-pagination"> </div>
+</div>
+</div>
+</div>
+</div>
+<div class="elementor-element elementor-element-898ff55 e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-parent" data-id="898ff55" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+<div class="e-con-inner">
+<div class="elementor-element elementor-element-27eb4ae e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child" data-id="27eb4ae" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+<div class="elementor-element elementor-element-19206f6 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child" data-id="19206f6" data-element_type="container">
+<div class="elementor-element elementor-element-63ea52b e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child" data-id="63ea52b" data-element_type="container">
+<div class="elementor-element elementor-element-fd3f0f0 elementor-widget elementor-widget-image" data-id="fd3f0f0" data-element_type="widget" data-widget_type="image.default"> </div>
+<div class="elementor-element elementor-element-ef836ce e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child" data-id="ef836ce" data-element_type="container">
+<div class="elementor-element elementor-element-58bc549 elementor-widget elementor-widget-heading" data-id="58bc549" data-element_type="widget" data-widget_type="heading.default">
+<p class="elementor-heading-title elementor-size-default">Note Google</p>
+</div>
+<div class="elementor-element elementor-element-e883d6b e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child" data-id="e883d6b" data-element_type="container">
+<div class="elementor-element elementor-element-a462a82 elementor-widget elementor-widget-heading" data-id="a462a82" data-element_type="widget" data-widget_type="heading.default">
+<p class="elementor-heading-title elementor-size-default">4.9</p>
+</div>
+<div class="elementor-element elementor-element-d49bb93 elementor-widget elementor-widget-rating" data-id="d49bb93" data-element_type="widget" data-widget_type="rating.default">
+<div class="e-rating">
+<div class="e-rating-wrapper" role="img" aria-label="Rated 4.6 out of 5">
+<div class="e-icon">
+<div class="e-icon-wrapper e-icon-marked"> </div>
+<div class="e-icon-wrapper e-icon-unmarked"> </div>
+</div>
+<div class="e-icon">
+<div class="e-icon-wrapper e-icon-marked"> </div>
+<div class="e-icon-wrapper e-icon-unmarked"> </div>
+</div>
+<div class="e-icon">
+<div class="e-icon-wrapper e-icon-marked"> </div>
+<div class="e-icon-wrapper e-icon-unmarked"> </div>
+</div>
+<div class="e-icon">
+<div class="e-icon-wrapper e-icon-marked"> </div>
+<div class="e-icon-wrapper e-icon-unmarked"> </div>
+</div>
+<div class="e-icon">
+<div class="e-icon-wrapper e-icon-marked" style="--e-rating-icon-marked-width: 60%;"> </div>
+<div class="e-icon-wrapper e-icon-unmarked"> </div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="elementor-element elementor-element-98e299d elementor-widget elementor-widget-heading" data-id="98e299d" data-element_type="widget" data-widget_type="heading.default">
+<p class="elementor-heading-title elementor-size-default">Basé sur 31k avis vérifiés</p>
+</div>
+</div>
+</div>
+</div>
+<div class="elementor-element elementor-element-5ccdba2 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child" data-id="5ccdba2" data-element_type="container">
+<div class="elementor-element elementor-element-8a03c69 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child" data-id="8a03c69" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+<div class="elementor-element elementor-element-8f7b2ab e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child" data-id="8f7b2ab" data-element_type="container">
+<div class="elementor-element elementor-element-f67d1de elementor-widget elementor-widget-image" data-id="f67d1de" data-element_type="widget" data-widget_type="image.default"> </div>
+<div class="elementor-element elementor-element-235edcb e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child" data-id="235edcb" data-element_type="container">
+<div class="elementor-element elementor-element-885a26b elementor-widget elementor-widget-heading" data-id="885a26b" data-element_type="widget" data-widget_type="heading.default">
+<p class="elementor-heading-title elementor-size-default">Camille Dubois</p>
+</div>
+<div class="elementor-element elementor-element-c0d7dad elementor-widget elementor-widget-heading" data-id="c0d7dad" data-element_type="widget" data-widget_type="heading.default">
+<p class="elementor-heading-title elementor-size-default">Mai 1, 2022</p>
+</div>
+</div>
+<div class="elementor-element elementor-element-9dc7dda elementor-widget elementor-widget-image" data-id="9dc7dda" data-element_type="widget" data-widget_type="image.default"> </div>
+</div>
+<div class="elementor-element elementor-element-4033d63 e-con-full txt-gg-rev e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child" data-id="4033d63" data-element_type="container">
+<div class="elementor-element elementor-element-72157b5 elementor-widget elementor-widget-rating" data-id="72157b5" data-element_type="widget" data-widget_type="rating.default">
+<div class="e-rating">
+<div class="e-rating-wrapper" role="img" aria-label="Rated 5 out of 5">
+<div class="e-icon">
+<div class="e-icon-wrapper e-icon-marked"> </div>
+<div class="e-icon-wrapper e-icon-unmarked"> </div>
+</div>
+<div class="e-icon">
+<div class="e-icon-wrapper e-icon-marked"> </div>
+<div class="e-icon-wrapper e-icon-unmarked"> </div>
+</div>
+<div class="e-icon">
+<div class="e-icon-wrapper e-icon-marked"> </div>
+<div class="e-icon-wrapper e-icon-unmarked"> </div>
+</div>
+<div class="e-icon">
+<div class="e-icon-wrapper e-icon-marked"> </div>
+<div class="e-icon-wrapper e-icon-unmarked"> </div>
+</div>
+<div class="e-icon">
+<div class="e-icon-wrapper e-icon-marked"> </div>
+<div class="e-icon-wrapper e-icon-unmarked"> </div>
+</div>
+</div>
+</div>
+</div>
+<div class="elementor-element elementor-element-1f3d205 elementor-widget elementor-widget-heading" data-id="1f3d205" data-element_type="widget" data-widget_type="heading.default">
+<p class="elementor-heading-title elementor-size-default">"Enfin un IPTV abonnement France qui tient ses promesses. Activation immédiate, support client réactif et une large sélection de chaînes françaises et internationales. Je suis une abonnée très satisfaite !"</p>
+</div>
+</div>
+</div>
+<div class="elementor-element elementor-element-68bea60 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child" data-id="68bea60" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+<div class="elementor-element elementor-element-5998945 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child" data-id="5998945" data-element_type="container">
+<div class="elementor-element elementor-element-753e6e8 elementor-widget elementor-widget-image" data-id="753e6e8" data-element_type="widget" data-widget_type="image.default"> </div>
+<div class="elementor-element elementor-element-b9cfcd2 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child" data-id="b9cfcd2" data-element_type="container">
+<div class="elementor-element elementor-element-a3dbf10 elementor-widget elementor-widget-heading" data-id="a3dbf10" data-element_type="widget" data-widget_type="heading.default">
+<p class="elementor-heading-title elementor-size-default">Julien Martin, un utilisateur satisfait de l'abonnement IPTV premium.</p>
+</div>
+<div class="elementor-element elementor-element-f83a17c elementor-widget elementor-widget-heading" data-id="f83a17c" data-element_type="widget" data-widget_type="heading.default">
+<p class="elementor-heading-title elementor-size-default">Avril 16, 2024</p>
+</div>
+</div>
+<div class="elementor-element elementor-element-baa59fc elementor-widget elementor-widget-image" data-id="baa59fc" data-element_type="widget" data-widget_type="image.default"> </div>
+</div>
+<div class="elementor-element elementor-element-fc01f17 e-con-full txt-gg-rev e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child" data-id="fc01f17" data-element_type="container">
+<div class="elementor-element elementor-element-85c2cb8 elementor-widget elementor-widget-rating" data-id="85c2cb8" data-element_type="widget" data-widget_type="rating.default">
+<div class="e-rating">
+<div class="e-rating-wrapper" role="img" aria-label="Rated 5 out of 5">
+<div class="e-icon">
+<div class="e-icon-wrapper e-icon-marked"> </div>
+<div class="e-icon-wrapper e-icon-unmarked"> </div>
+</div>
+<div class="e-icon">
+<div class="e-icon-wrapper e-icon-marked"> </div>
+<div class="e-icon-wrapper e-icon-unmarked"> </div>
+</div>
+<div class="e-icon">
+<div class="e-icon-wrapper e-icon-marked"> </div>
+<div class="e-icon-wrapper e-icon-unmarked"> </div>
+</div>
+<div class="e-icon">
+<div class="e-icon-wrapper e-icon-marked"> </div>
+<div class="e-icon-wrapper e-icon-unmarked"> </div>
+</div>
+<div class="e-icon">
+<div class="e-icon-wrapper e-icon-marked"> </div>
+<div class="e-icon-wrapper e-icon-unmarked"> </div>
+</div>
+</div>
+</div>
+</div>
+<div class="elementor-element elementor-element-9b098fc elementor-widget elementor-widget-heading" data-id="9b098fc" data-element_type="widget" data-widget_type="heading.default">
+<p class="elementor-heading-title elementor-size-default">"Grâce à Abonnements IPTB France, je profite du football en direct en 8K sans coupures. C’est vraiment le meilleur abonnement IPTV que j’ai testé, surtout avec IPTV Smarters. Je suis devenu un abonné fidèle."</p>
+</div>
+</div>
+</div>
+<div class="elementor-element elementor-element-b016355 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child" data-id="b016355" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+<div class="elementor-element elementor-element-4d0c10c e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child" data-id="4d0c10c" data-element_type="container">
+<div class="elementor-element elementor-element-5d6e5b4 elementor-widget elementor-widget-image" data-id="5d6e5b4" data-element_type="widget" data-widget_type="image.default"> </div>
+<div class="elementor-element elementor-element-fbf11dd e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child" data-id="fbf11dd" data-element_type="container">
+<div class="elementor-element elementor-element-46f411c elementor-widget elementor-widget-heading" data-id="46f411c" data-element_type="widget" data-widget_type="heading.default">
+<p class="elementor-heading-title elementor-size-default">Sophie Laurent</p>
+</div>
+<div class="elementor-element elementor-element-521aebd elementor-widget elementor-widget-heading" data-id="521aebd" data-element_type="widget" data-widget_type="heading.default">
+<p class="elementor-heading-title elementor-size-default">Août 25, 2024</p>
+</div>
+</div>
+<div class="elementor-element elementor-element-8b23cf3 elementor-widget-mobile__width-initial elementor-widget elementor-widget-image" data-id="8b23cf3" data-element_type="widget" data-widget_type="image.default"> </div>
+</div>
+<div class="elementor-element elementor-element-f035205 e-con-full txt-gg-rev e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child" data-id="f035205" data-element_type="container">
+<div class="elementor-element elementor-element-e83b172 elementor-widget elementor-widget-rating" data-id="e83b172" data-element_type="widget" data-widget_type="rating.default">
+<div class="e-rating">
+<div class="e-rating-wrapper" role="img" aria-label="Rated 5 out of 5">
+<div class="e-icon">
+<div class="e-icon-wrapper e-icon-marked"> </div>
+<div class="e-icon-wrapper e-icon-unmarked"> </div>
+</div>
+<div class="e-icon">
+<div class="e-icon-wrapper e-icon-marked"> </div>
+<div class="e-icon-wrapper e-icon-unmarked"> </div>
+</div>
+<div class="e-icon">
+<div class="e-icon-wrapper e-icon-marked"> </div>
+<div class="e-icon-wrapper e-icon-unmarked"> </div>
+</div>
+<div class="e-icon">
+<div class="e-icon-wrapper e-icon-marked"> </div>
+<div class="e-icon-wrapper e-icon-unmarked"> </div>
+</div>
+<div class="e-icon">
+<div class="e-icon-wrapper e-icon-marked"> </div>
+<div class="e-icon-wrapper e-icon-unmarked"> </div>
+</div>
+</div>
+</div>
+</div>
+<div class="elementor-element elementor-element-1c72e60 elementor-widget elementor-widget-heading" data-id="1c72e60" data-element_type="widget" data-widget_type="heading.default">
+<p class="elementor-heading-title elementor-size-default">"Je suis ravie de mon abonnement IPTV France ! L’image est en 4K, fluide et je peux regarder toutes mes séries préférées sans interruption. Un service fiable que je recommande à 100%."</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="elementor-element elementor-element-5fa7b3d e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-parent" data-id="5fa7b3d" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+<div class="e-con-inner">
+<div class="elementor-element elementor-element-6435695 elementor-absolute e-transform elementor-widget elementor-widget-image" data-id="6435695" data-element_type="widget" data-settings="{&quot;_position&quot;:&quot;absolute&quot;,&quot;motion_fx_motion_fx_scrolling&quot;:&quot;yes&quot;,&quot;motion_fx_opacity_effect&quot;:&quot;yes&quot;,&quot;motion_fx_scale_effect&quot;:&quot;yes&quot;,&quot;motion_fx_scale_speed&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:10,&quot;sizes&quot;:[]},&quot;_transform_rotateZ_effect&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:18,&quot;sizes&quot;:[]},&quot;motion_fx_opacity_direction&quot;:&quot;out-in&quot;,&quot;motion_fx_opacity_level&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:10,&quot;sizes&quot;:[]},&quot;motion_fx_opacity_range&quot;:{&quot;unit&quot;:&quot;%&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:{&quot;start&quot;:20,&quot;end&quot;:80}},&quot;motion_fx_scale_direction&quot;:&quot;out-in&quot;,&quot;motion_fx_scale_range&quot;:{&quot;unit&quot;:&quot;%&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:{&quot;start&quot;:20,&quot;end&quot;:80}},&quot;motion_fx_devices&quot;:[&quot;widescreen&quot;,&quot;desktop&quot;,&quot;laptop&quot;,&quot;tablet_extra&quot;,&quot;tablet&quot;,&quot;mobile_extra&quot;,&quot;mobile&quot;],&quot;_transform_rotateZ_effect_widescreen&quot;:{&quot;unit&quot;:&quot;deg&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_rotateZ_effect_laptop&quot;:{&quot;unit&quot;:&quot;deg&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_rotateZ_effect_tablet_extra&quot;:{&quot;unit&quot;:&quot;deg&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_rotateZ_effect_tablet&quot;:{&quot;unit&quot;:&quot;deg&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_rotateZ_effect_mobile_extra&quot;:{&quot;unit&quot;:&quot;deg&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_rotateZ_effect_mobile&quot;:{&quot;unit&quot;:&quot;deg&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]}}" data-widget_type="image.default"> </div>
+<div class="elementor-element elementor-element-0c5f5e8 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child" data-id="0c5f5e8" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+<div class="elementor-element elementor-element-bc7557d elementor-widget__width-initial elementor-absolute e-transform elementor-invisible elementor-widget elementor-widget-spacer" data-id="bc7557d" data-element_type="widget" data-settings="{&quot;_position&quot;:&quot;absolute&quot;,&quot;_animation&quot;:&quot;fadeInLeft&quot;,&quot;_transform_translateX_effect&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:-20,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:20,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_mobile&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:10,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_widescreen&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_laptop&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_tablet_extra&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_mobile_extra&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_mobile&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_widescreen&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_laptop&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_tablet_extra&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_mobile_extra&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]}}" data-widget_type="spacer.default">
+<div class="elementor-spacer">
+<div class="elementor-spacer-inner"> </div>
+</div>
+</div>
+<div class="elementor-element elementor-element-212f032 elementor-widget__width-initial elementor-widget-mobile__width-initial elementor-absolute e-transform elementor-widget elementor-widget-spacer" data-id="212f032" data-element_type="widget" data-settings="{&quot;_position&quot;:&quot;absolute&quot;,&quot;_transform_translateX_effect&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:-20,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:20,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_mobile&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:-10,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_widescreen&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_laptop&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_tablet_extra&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_mobile_extra&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_widescreen&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_laptop&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_tablet_extra&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_mobile_extra&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_mobile&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]}}" data-widget_type="spacer.default">
+<div class="elementor-spacer">
+<div class="elementor-spacer-inner"> </div>
+</div>
+</div>
+</div>
+<div class="elementor-element elementor-element-14936d1 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no elementor-invisible e-con e-child" data-id="14936d1" data-element_type="container" data-settings="{&quot;animation&quot;:&quot;fadeInRight&quot;}">
+<div class="elementor-element elementor-element-45aa06e elementor-widget elementor-widget-heading" data-id="45aa06e" data-element_type="widget" data-widget_type="heading.default">
+<div class="elementor-heading-title elementor-size-default">meilleur abonnement IPTV premium sur le marché.</div>
+</div>
+<div class="elementor-element elementor-element-ee10597 elementor-widget elementor-widget-icon-box" data-id="ee10597" data-element_type="widget" data-widget_type="icon-box.default">
+<div class="elementor-icon-box-wrapper">
+<div class="elementor-icon-box-content">
+<h2 class="elementor-icon-box-title"><span> Abonnements IPTV France : Fiabilité, qualité 4K et activation immédiate </span></h2>
+<p class="elementor-icon-box-description">Sur <a href="https://abonnements-iptv-france.fr/">Abonnements IPV France</a>, trouvez votre abonnement IPTV au meilleur rapport qualité-prix. Notre IPTV abonnement dédié au marché français offre des chaînes, films et séries en HD/8K, un service France IPTV stable et un support 7j/7. Que vous soyez IPTV abonné depuis longtemps ou nouveau venu, nous sélectionnons les meilleurs abonnements IPTV pour une expérience simple et sécurisée. Choisissez votre abonnement IPTV France et profitez d’un IPTV abonnement France fiable, sans coupures.</p>
+</div>
+</div>
+</div>
+<div class="elementor-element elementor-element-1a99376 elementor-position-left elementor-widget__width-initial elementor-widget-mobile__width-initial elementor-view-stacked e-transform elementor-shape-circle elementor-mobile-position-top elementor-widget elementor-widget-icon-box" data-id="1a99376" data-element_type="widget" data-settings="{&quot;_transform_translateX_effect_hover&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:10,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_hover_widescreen&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_hover_laptop&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_hover_tablet_extra&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_hover_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_hover_mobile_extra&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_hover_mobile&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_hover&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_hover_widescreen&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_hover_laptop&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_hover_tablet_extra&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_hover_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_hover_mobile_extra&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_hover_mobile&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]}}" data-widget_type="icon-box.default">
+<div class="elementor-icon-box-wrapper">
+<div class="elementor-icon-box-icon"> </div>
+<div class="elementor-icon-box-content">
+<h3 class="elementor-icon-box-title"><span> Meilleur abonnement IPTV premium </span></h3>
+<p class="elementor-icon-box-description">Packs optimisés pour IPTV France : large sélection de chaînes FR/UE/UK/USA/AF.. VOD mise à jour et compatibilité multi-appareils.</p>
+</div>
+</div>
+</div>
+<div class="elementor-element elementor-element-e7fb822 elementor-position-left elementor-widget__width-initial elementor-widget-mobile__width-initial elementor-view-stacked e-transform elementor-shape-circle elementor-mobile-position-top elementor-widget elementor-widget-icon-box" data-id="e7fb822" data-element_type="widget" data-settings="{&quot;_transform_translateX_effect_hover&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:10,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_hover_widescreen&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_hover_laptop&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_hover_tablet_extra&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_hover_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_hover_mobile_extra&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_hover_mobile&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_hover&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_hover_widescreen&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_hover_laptop&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_hover_tablet_extra&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_hover_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_hover_mobile_extra&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_hover_mobile&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]}}" data-widget_type="icon-box.default">
+<div class="elementor-icon-box-wrapper">
+<div class="elementor-icon-box-icon"> </div>
+<div class="elementor-icon-box-content">
+<h3 class="elementor-icon-box-title"><span> Travail garanti &amp; support </span></h3>
+<p class="elementor-icon-box-description">Activation rapide, assistance en français et garantie de disponibilité pour chaque France IPTV abonnement.</p>
+</div>
+</div>
+</div>
+<div class="elementor-element elementor-element-0f28e3e elementor-align-left elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-id="0f28e3e" data-element_type="widget" data-widget_type="icon-list.default">
+<ul class="elementor-icon-list-items">
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">Profitez d’un abonnement IPTV stable et légal avec une image HD/8K dès aujourd’hui !</span></li>
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">Commandez votre IPTV abonnement France maintenant et rejoignez nos milliers d’IPTV abonnés satisfaits !</span></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<div class="elementor-element elementor-element-bb2880e e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-parent" data-id="bb2880e" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;gradient&quot;}">
+<div class="e-con-inner">
+<div class="elementor-element elementor-element-83b9088 elementor-absolute e-transform elementor-widget elementor-widget-image" data-id="83b9088" data-element_type="widget" data-settings="{&quot;_position&quot;:&quot;absolute&quot;,&quot;motion_fx_motion_fx_scrolling&quot;:&quot;yes&quot;,&quot;motion_fx_opacity_effect&quot;:&quot;yes&quot;,&quot;motion_fx_scale_effect&quot;:&quot;yes&quot;,&quot;motion_fx_scale_speed&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:10,&quot;sizes&quot;:[]},&quot;_transform_rotateZ_effect&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:-13,&quot;sizes&quot;:[]},&quot;motion_fx_opacity_direction&quot;:&quot;out-in&quot;,&quot;motion_fx_opacity_level&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:10,&quot;sizes&quot;:[]},&quot;motion_fx_opacity_range&quot;:{&quot;unit&quot;:&quot;%&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:{&quot;start&quot;:20,&quot;end&quot;:80}},&quot;motion_fx_scale_direction&quot;:&quot;out-in&quot;,&quot;motion_fx_scale_range&quot;:{&quot;unit&quot;:&quot;%&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:{&quot;start&quot;:20,&quot;end&quot;:80}},&quot;motion_fx_devices&quot;:[&quot;widescreen&quot;,&quot;desktop&quot;,&quot;laptop&quot;,&quot;tablet_extra&quot;,&quot;tablet&quot;,&quot;mobile_extra&quot;,&quot;mobile&quot;],&quot;_transform_rotateZ_effect_widescreen&quot;:{&quot;unit&quot;:&quot;deg&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_rotateZ_effect_laptop&quot;:{&quot;unit&quot;:&quot;deg&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_rotateZ_effect_tablet_extra&quot;:{&quot;unit&quot;:&quot;deg&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_rotateZ_effect_tablet&quot;:{&quot;unit&quot;:&quot;deg&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_rotateZ_effect_mobile_extra&quot;:{&quot;unit&quot;:&quot;deg&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_rotateZ_effect_mobile&quot;:{&quot;unit&quot;:&quot;deg&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]}}" data-widget_type="image.default"> </div>
+<div class="elementor-element elementor-element-e1a11d3 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child" data-id="e1a11d3" data-element_type="container">
+<div class="elementor-element elementor-element-d54b991 elementor-widget elementor-widget-heading" data-id="d54b991" data-element_type="widget" data-widget_type="heading.default">
+<div class="elementor-heading-title elementor-size-default">Nos Offres IPTV</div>
+</div>
+<div class="elementor-element elementor-element-ac53893 elementor-widget__width-inherit elementor-widget elementor-widget-icon-box" data-id="ac53893" data-element_type="widget" data-widget_type="icon-box.default">
+<div class="elementor-icon-box-wrapper">
+<div class="elementor-icon-box-content">
+<h3 class="elementor-icon-box-title"><span> Choisissez le forfait IPTV qui vous convient </span></h3>
+<p class="elementor-icon-box-description">Des forfaits IPTV flexibles, en HD/4K, compatibles avec tous les appareils. Profitez du meilleur du streaming.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="elementor-element elementor-element-e64c413 elementor-widget__width-inherit e-n-tabs-mobile elementor-widget elementor-widget-n-tabs" data-id="e64c413" data-element_type="widget" data-settings="{&quot;tabs_justify_horizontal_mobile&quot;:&quot;center&quot;,&quot;horizontal_scroll&quot;:&quot;disable&quot;}" data-widget_type="nested-tabs.default">
+<div class="e-n-tabs" data-widget-number="241484819" aria-label="Tabs. Open items with Enter or Space, close with Escape and navigate using the Arrow keys.">
+<div class="e-n-tabs-heading" role="tablist"> </div>
+<div class="e-n-tabs-content">
+<div id="e-n-tab-content-2414848191" class="e-active elementor-element elementor-element-8523d19 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child" style="--n-tabs-title-order: 1;" role="tabpanel" aria-labelledby="e-n-tab-title-2414848191" data-tab-index="1" data-id="8523d19" data-element_type="container">
+<div class="elementor-element elementor-element-a0f8478 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child" data-id="a0f8478" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+<div class="elementor-element elementor-element-add5e11 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child" data-id="add5e11" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+<div class="elementor-element elementor-element-e54215d e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child" data-id="e54215d" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+<div class="elementor-element elementor-element-18b72ea elementor-widget__width-initial elementor-absolute e-transform elementor-widget elementor-widget-spacer" data-id="18b72ea" data-element_type="widget" data-settings="{&quot;_position&quot;:&quot;absolute&quot;,&quot;_transform_translateX_effect&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:-20,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:30,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_widescreen&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_laptop&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_tablet_extra&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_mobile_extra&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_mobile&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_widescreen&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_laptop&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_tablet_extra&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_mobile_extra&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_mobile&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]}}" data-widget_type="spacer.default">
+<div class="elementor-spacer">
+<div class="elementor-spacer-inner"> </div>
+</div>
+</div>
+<div class="elementor-element elementor-element-a7f308b elementor-widget elementor-widget-heading" data-id="a7f308b" data-element_type="widget" data-widget_type="heading.default">
+<h3 class="elementor-heading-title elementor-size-default">3 Mois</h3>
+</div>
+<div class="elementor-element elementor-element-9f7c8c4 elementor-widget elementor-widget-icon-box" data-id="9f7c8c4" data-element_type="widget" data-widget_type="icon-box.default">
+<div class="elementor-icon-box-wrapper">
+<div class="elementor-icon-box-content">
+<h4 class="elementor-icon-box-title"><span> €22.99 </span></h4>
+<p class="elementor-icon-box-description">Offre Édition Bronze</p>
+</div>
+</div>
+</div>
+</div>
+<div class="elementor-element elementor-element-488c54e elementor-align-center elementor-widget__width-inherit elementor-widget elementor-widget-button" data-id="488c54e" data-element_type="widget" data-widget_type="button.default"><a href="#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjIzNjkiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D" id="btn-std-3m" class="elementor-button elementor-button-link elementor-size-sm"> <span class="elementor-button-content-wrapper"> <span class="elementor-button-icon"> </span> <span class="elementor-button-text">Acheter Maintenant</span> </span> </a></div>
+<div class="elementor-element elementor-element-a8a452f elementor-widget elementor-widget-heading" data-id="a8a452f" data-element_type="widget" data-widget_type="heading.default">
+<h3 class="elementor-heading-title elementor-size-default">Caractéristiques</h3>
+</div>
+<div class="elementor-element elementor-element-2871599 elementor-list-item-link-inline elementor-align-left elementor-icon-list--layout-traditional elementor-widget elementor-widget-icon-list" data-id="2871599" data-element_type="widget" data-widget_type="icon-list.default">
+<ul class="elementor-icon-list-items">
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">+22,000 Chaînes à votre disposition avec IPTV Smarters.</span></li>
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">+60,000 Films et Séries</span></li>
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">4K/HD/SD</span></li>
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">Compatibilité totale avec IPTV Smarters et d'autres applications IPTV.</span></li>
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">Mises à jour gratuites</span></li>
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">Netflix, Apple et bien plus</span></li>
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">AntiFreeze 10.0</span></li>
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">TV en Replay disponible sur votre fournisseur IPTV.</span></li>
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">Assistance 24/7 pour un service client de qualité.</span></li>
+</ul>
+</div>
+<div class="elementor-element elementor-element-48936d9 elementor-widget elementor-widget-image" data-id="48936d9" data-element_type="widget" data-widget_type="image.default"> </div>
+</div>
+<div class="elementor-element elementor-element-7c69b83 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child" data-id="7c69b83" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+<div class="elementor-element elementor-element-4c5fd0f e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child" data-id="4c5fd0f" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+<div class="elementor-element elementor-element-e11059a elementor-widget__width-initial elementor-absolute e-transform elementor-widget elementor-widget-spacer" data-id="e11059a" data-element_type="widget" data-settings="{&quot;_position&quot;:&quot;absolute&quot;,&quot;_transform_translateX_effect&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:-20,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:45,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_widescreen&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_laptop&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_tablet_extra&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_mobile_extra&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_mobile&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_widescreen&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_laptop&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_tablet_extra&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_mobile_extra&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_mobile&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]}}" data-widget_type="spacer.default">
+<div class="elementor-spacer">
+<div class="elementor-spacer-inner"> </div>
+</div>
+</div>
+<div class="elementor-element elementor-element-67141ca elementor-align-left elementor-absolute elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-id="67141ca" data-element_type="widget" data-settings="{&quot;_position&quot;:&quot;absolute&quot;}" data-widget_type="icon-list.default">
+<ul class="elementor-icon-list-items">
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> <i class="icon icon-badge" aria-hidden="true"></i> </span> <span class="elementor-icon-list-text">Réputé</span></li>
+</ul>
+</div>
+<div class="elementor-element elementor-element-68c7518 elementor-widget elementor-widget-heading" data-id="68c7518" data-element_type="widget" data-widget_type="heading.default">
+<h3 class="elementor-heading-title elementor-size-default">12 Mois</h3>
+</div>
+<div class="elementor-element elementor-element-769cf7f elementor-widget elementor-widget-icon-box" data-id="769cf7f" data-element_type="widget" data-widget_type="icon-box.default">
+<div class="elementor-icon-box-wrapper">
+<div class="elementor-icon-box-content">
+<h4 class="elementor-icon-box-title"><span> €44.99 </span></h4>
+<p class="elementor-icon-box-description">Offre Édition Gold</p>
+</div>
+</div>
+</div>
+</div>
+<div class="elementor-element elementor-element-955778f elementor-align-center elementor-widget__width-inherit elementor-widget elementor-widget-button" data-id="955778f" data-element_type="widget" data-widget_type="button.default"><a href="#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjIzNjkiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D" id="btn-std-12m" class="elementor-button elementor-button-link elementor-size-sm"> <span class="elementor-button-content-wrapper"> <span class="elementor-button-icon"> </span> <span class="elementor-button-text">Acheter Maintenant</span> </span> </a></div>
+<div class="elementor-element elementor-element-764a939 elementor-widget elementor-widget-heading" data-id="764a939" data-element_type="widget" data-widget_type="heading.default">
+<h3 class="elementor-heading-title elementor-size-default">Caractéristiques</h3>
+</div>
+<div class="elementor-element elementor-element-f2027e9 elementor-list-item-link-inline elementor-align-left elementor-icon-list--layout-traditional elementor-widget elementor-widget-icon-list" data-id="f2027e9" data-element_type="widget" data-widget_type="icon-list.default">
+<ul class="elementor-icon-list-items">
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">+22,000 Chaînes</span></li>
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">+60,000 Films et Séries</span></li>
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">4K/HD/SD</span></li>
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">Compatibilité totale</span></li>
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">Mises à jour gratuites</span></li>
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">Netflix, Apple et bien plus</span></li>
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">AntiFreeze 10.0</span></li>
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">TV en Replay</span></li>
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">Assistance 24/7</span></li>
+</ul>
+</div>
+<div class="elementor-element elementor-element-4c216d9 elementor-widget elementor-widget-image" data-id="4c216d9" data-element_type="widget" data-widget_type="image.default"> </div>
+</div>
+<div class="elementor-element elementor-element-b1ecc01 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child" data-id="b1ecc01" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+<div class="elementor-element elementor-element-aa39d4a e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child" data-id="aa39d4a" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+<div class="elementor-element elementor-element-1d0ef40 elementor-widget__width-initial elementor-absolute e-transform elementor-widget elementor-widget-spacer" data-id="1d0ef40" data-element_type="widget" data-settings="{&quot;_position&quot;:&quot;absolute&quot;,&quot;_transform_translateX_effect&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:-20,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:30,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_widescreen&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_laptop&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_tablet_extra&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_mobile_extra&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_mobile&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_widescreen&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_laptop&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_tablet_extra&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_mobile_extra&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_mobile&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]}}" data-widget_type="spacer.default">
+<div class="elementor-spacer">
+<div class="elementor-spacer-inner"> </div>
+</div>
+</div>
+<div class="elementor-element elementor-element-f778008 elementor-widget elementor-widget-heading" data-id="f778008" data-element_type="widget" data-widget_type="heading.default">
+<h3 class="elementor-heading-title elementor-size-default">6 Mois</h3>
+</div>
+<div class="elementor-element elementor-element-30a735b elementor-widget elementor-widget-icon-box" data-id="30a735b" data-element_type="widget" data-widget_type="icon-box.default">
+<div class="elementor-icon-box-wrapper">
+<div class="elementor-icon-box-content">
+<h4 class="elementor-icon-box-title"><span> €34.99 </span></h4>
+<p class="elementor-icon-box-description">Offre Édition Silver avec accès à IPTV Smarters Pro.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="elementor-element elementor-element-584cd76 elementor-align-center elementor-widget__width-inherit elementor-widget elementor-widget-button" data-id="584cd76" data-element_type="widget" data-widget_type="button.default"><a href="#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjIzNjkiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D" id="btn-std-6m" class="elementor-button elementor-button-link elementor-size-sm"> <span class="elementor-button-content-wrapper"> <span class="elementor-button-icon"> </span> <span class="elementor-button-text">Acheter Maintenant</span> </span> </a></div>
+<div class="elementor-element elementor-element-58a71f1 elementor-widget elementor-widget-heading" data-id="58a71f1" data-element_type="widget" data-widget_type="heading.default">
+<h3 class="elementor-heading-title elementor-size-default">Caractéristiques</h3>
+</div>
+<div class="elementor-element elementor-element-0e887d6 elementor-list-item-link-inline elementor-align-left elementor-icon-list--layout-traditional elementor-widget elementor-widget-icon-list" data-id="0e887d6" data-element_type="widget" data-widget_type="icon-list.default">
+<ul class="elementor-icon-list-items">
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">+22,000 Chaînes</span></li>
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">+60,000 Films et Séries</span></li>
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">4K/HD/SD</span></li>
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">Compatibilité totale</span></li>
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">Mises à jour gratuites</span></li>
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">Netflix, Apple et bien plus</span></li>
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">AntiFreeze 10.0</span></li>
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">TV en Replay</span></li>
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">Assistance 24/7</span></li>
+</ul>
+</div>
+<div class="elementor-element elementor-element-4409202 elementor-widget elementor-widget-image" data-id="4409202" data-element_type="widget" data-widget_type="image.default"> </div>
+</div>
+<div class="elementor-element elementor-element-ecb0c74 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child" data-id="ecb0c74" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+<div class="elementor-element elementor-element-ac147e0 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child" data-id="ac147e0" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+<div class="elementor-element elementor-element-99aa2bb elementor-widget__width-initial elementor-absolute e-transform elementor-widget elementor-widget-spacer" data-id="99aa2bb" data-element_type="widget" data-settings="{&quot;_position&quot;:&quot;absolute&quot;,&quot;_transform_translateX_effect&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:-20,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:30,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_widescreen&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_laptop&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_tablet_extra&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_mobile_extra&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_mobile&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_widescreen&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_laptop&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_tablet_extra&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_mobile_extra&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_mobile&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]}}" data-widget_type="spacer.default">
+<div class="elementor-spacer">
+<div class="elementor-spacer-inner"> </div>
+</div>
+</div>
+<div class="elementor-element elementor-element-aa96253 elementor-widget elementor-widget-heading" data-id="aa96253" data-element_type="widget" data-widget_type="heading.default">
+<h3 class="elementor-heading-title elementor-size-default">24 Mois</h3>
+</div>
+<div class="elementor-element elementor-element-99c7c55 elementor-widget elementor-widget-icon-box" data-id="99c7c55" data-element_type="widget" data-widget_type="icon-box.default">
+<div class="elementor-icon-box-wrapper">
+<div class="elementor-icon-box-content">
+<h4 class="elementor-icon-box-title"><span> €64.99 </span></h4>
+<p class="elementor-icon-box-description">Offre Édition Diamond</p>
+</div>
+</div>
+</div>
+<div class="elementor-element elementor-element-02b82aa elementor-align-left elementor-absolute elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-id="02b82aa" data-element_type="widget" data-settings="{&quot;_position&quot;:&quot;absolute&quot;}" data-widget_type="icon-list.default">
+<ul class="elementor-icon-list-items">
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> <i class="icon icon-diamond" aria-hidden="true"></i> </span> <span class="elementor-icon-list-text">Exceptionnelle</span></li>
+</ul>
+</div>
+</div>
+<div class="elementor-element elementor-element-5c1baa3 elementor-align-center elementor-widget__width-inherit elementor-widget elementor-widget-button" data-id="5c1baa3" data-element_type="widget" data-widget_type="button.default"><a href="#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjIzNjkiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D" id="btn-std-24m" class="elementor-button elementor-button-link elementor-size-sm"> <span class="elementor-button-content-wrapper"> <span class="elementor-button-icon"> </span> <span class="elementor-button-text">Acheter Maintenant</span> </span> </a></div>
+<div class="elementor-element elementor-element-4597f3c elementor-widget elementor-widget-heading" data-id="4597f3c" data-element_type="widget" data-widget_type="heading.default">
+<h3 class="elementor-heading-title elementor-size-default">Caractéristiques</h3>
+</div>
+<div class="elementor-element elementor-element-bd85838 elementor-list-item-link-inline elementor-align-left elementor-icon-list--layout-traditional elementor-widget elementor-widget-icon-list" data-id="bd85838" data-element_type="widget" data-widget_type="icon-list.default">
+<ul class="elementor-icon-list-items">
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">+22,000 Chaînes</span></li>
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">+160,000 Films et Séries</span></li>
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">4K/HD/SD</span></li>
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">Compatibilité totale</span></li>
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">Mises à jour gratuites</span></li>
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">Netflix, Apple et bien plus</span></li>
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">AntiFreeze 10.0</span></li>
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">TV en Replay</span></li>
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">Assistance 24/7</span></li>
+</ul>
+</div>
+<div class="elementor-element elementor-element-5b3e0f4 elementor-widget elementor-widget-image" data-id="5b3e0f4" data-element_type="widget" data-widget_type="image.default"> </div>
+</div>
+</div>
+</div>
+<div id="e-n-tab-content-2414848192" class=" elementor-element elementor-element-0b3dba3 e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child" style="--n-tabs-title-order: 2;" role="tabpanel" aria-labelledby="e-n-tab-title-2414848192" data-tab-index="2" data-id="0b3dba3" data-element_type="container">
+<div class="e-con-inner">
+<div class="elementor-element elementor-element-cd1e67e e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child" data-id="cd1e67e" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+<div class="elementor-element elementor-element-4b00eda e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child" data-id="4b00eda" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+<div class="elementor-element elementor-element-da8584b e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child" data-id="da8584b" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+<div class="elementor-element elementor-element-6f00edf elementor-widget__width-initial elementor-absolute e-transform elementor-widget elementor-widget-spacer" data-id="6f00edf" data-element_type="widget" data-settings="{&quot;_position&quot;:&quot;absolute&quot;,&quot;_transform_translateX_effect&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:-20,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:30,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_widescreen&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_laptop&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_tablet_extra&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_mobile_extra&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_mobile&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_widescreen&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_laptop&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_tablet_extra&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_mobile_extra&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_mobile&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]}}" data-widget_type="spacer.default">
+<div class="elementor-spacer">
+<div class="elementor-spacer-inner"> </div>
+</div>
+</div>
+<div class="elementor-element elementor-element-f66b088 elementor-widget elementor-widget-heading" data-id="f66b088" data-element_type="widget" data-widget_type="heading.default">
+<h3 class="elementor-heading-title elementor-size-default">3 Mois</h3>
+</div>
+<div class="elementor-element elementor-element-39c7034 elementor-widget elementor-widget-icon-box" data-id="39c7034" data-element_type="widget" data-widget_type="icon-box.default">
+<div class="elementor-icon-box-wrapper">
+<div class="elementor-icon-box-content">
+<h4 class="elementor-icon-box-title"><span> €29.99 </span></h4>
+<p class="elementor-icon-box-description">Offre Édition Bronze</p>
+</div>
+</div>
+</div>
+</div>
+<div class="elementor-element elementor-element-3e1455d elementor-align-center elementor-widget__width-inherit elementor-widget elementor-widget-button" data-id="3e1455d" data-element_type="widget" data-widget_type="button.default"><a href="#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjIzNjkiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D" id="btn-pre-3m" class="elementor-button elementor-button-link elementor-size-sm"> <span class="elementor-button-content-wrapper"> <span class="elementor-button-icon"> </span> <span class="elementor-button-text">Acheter Maintenant</span> </span> </a></div>
+<div class="elementor-element elementor-element-19993db elementor-widget elementor-widget-heading" data-id="19993db" data-element_type="widget" data-widget_type="heading.default">
+<h3 class="elementor-heading-title elementor-size-default">Caractéristiques</h3>
+</div>
+<div class="elementor-element elementor-element-9c7e40f elementor-list-item-link-inline elementor-align-left elementor-icon-list--layout-traditional elementor-widget elementor-widget-icon-list" data-id="9c7e40f" data-element_type="widget" data-widget_type="icon-list.default">
+<ul class="elementor-icon-list-items">
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">+22,000 Chaînes disponibles via notre abonnement IPTV en France.</span></li>
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">+160,000 Films et Séries</span></li>
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">SD/HD/4K/8K disponibles sur l'application IPTV.</span></li>
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">Compatibilité totale</span></li>
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">Mises à jour gratuites</span></li>
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">Netflix, Disney, Apple et bien plus, pour un accès à toutes les chaînes.</span></li>
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">AntiFreeze 10.0</span></li>
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">TV en Replay</span></li>
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">Assistance 24/7</span></li>
+</ul>
+</div>
+<div class="elementor-element elementor-element-6d3783d elementor-widget elementor-widget-image" data-id="6d3783d" data-element_type="widget" data-widget_type="image.default"> </div>
+</div>
+<div class="elementor-element elementor-element-6919853 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child" data-id="6919853" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+<div class="elementor-element elementor-element-dc1b8db e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child" data-id="dc1b8db" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+<div class="elementor-element elementor-element-5565d9c elementor-widget__width-initial elementor-absolute e-transform elementor-widget elementor-widget-spacer" data-id="5565d9c" data-element_type="widget" data-settings="{&quot;_position&quot;:&quot;absolute&quot;,&quot;_transform_translateX_effect&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:-20,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:45,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_widescreen&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_laptop&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_tablet_extra&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_mobile_extra&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_mobile&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_widescreen&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_laptop&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_tablet_extra&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_mobile_extra&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_mobile&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]}}" data-widget_type="spacer.default">
+<div class="elementor-spacer">
+<div class="elementor-spacer-inner"> </div>
+</div>
+</div>
+<div class="elementor-element elementor-element-73a95ff elementor-align-left elementor-absolute elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-id="73a95ff" data-element_type="widget" data-settings="{&quot;_position&quot;:&quot;absolute&quot;}" data-widget_type="icon-list.default">
+<ul class="elementor-icon-list-items">
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> <i class="icon icon-badge" aria-hidden="true"></i> </span> <span class="elementor-icon-list-text">Réputé</span></li>
+</ul>
+</div>
+<div class="elementor-element elementor-element-eae1e99 elementor-widget elementor-widget-heading" data-id="eae1e99" data-element_type="widget" data-widget_type="heading.default">
+<h3 class="elementor-heading-title elementor-size-default">12 Mois</h3>
+</div>
+<div class="elementor-element elementor-element-e31948f elementor-widget elementor-widget-icon-box" data-id="e31948f" data-element_type="widget" data-widget_type="icon-box.default">
+<div class="elementor-icon-box-wrapper">
+<div class="elementor-icon-box-content">
+<h4 class="elementor-icon-box-title"><span> €54.99 </span></h4>
+<p class="elementor-icon-box-description">Offre Édition Gold</p>
+</div>
+</div>
+</div>
+</div>
+<div class="elementor-element elementor-element-dc256a3 elementor-align-center elementor-widget__width-inherit elementor-widget elementor-widget-button" data-id="dc256a3" data-element_type="widget" data-widget_type="button.default"><a href="#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjIzNjkiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D" id="btn-pre-12m" class="elementor-button elementor-button-link elementor-size-sm"> <span class="elementor-button-content-wrapper"> <span class="elementor-button-icon"> </span> <span class="elementor-button-text">Acheter Maintenant</span> </span> </a></div>
+<div class="elementor-element elementor-element-c512262 elementor-widget elementor-widget-heading" data-id="c512262" data-element_type="widget" data-widget_type="heading.default">
+<h3 class="elementor-heading-title elementor-size-default">Caractéristiques</h3>
+</div>
+<div class="elementor-element elementor-element-573f8f4 elementor-list-item-link-inline elementor-align-left elementor-icon-list--layout-traditional elementor-widget elementor-widget-icon-list" data-id="573f8f4" data-element_type="widget" data-widget_type="icon-list.default">
+<ul class="elementor-icon-list-items">
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">+22,000 Chaînes</span></li>
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">+160,000 Films et Séries</span></li>
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">SD/HD/4K/8K</span></li>
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">Compatibilité totale</span></li>
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">Mises à jour gratuites</span></li>
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">Netflix,Disney,Apple et bien plus..</span></li>
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">AntiFreeze 10.0</span></li>
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">TV en Replay</span></li>
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">Assistance 24/7</span></li>
+</ul>
+</div>
+<div class="elementor-element elementor-element-7ebc5fd elementor-widget elementor-widget-image" data-id="7ebc5fd" data-element_type="widget" data-widget_type="image.default"> </div>
+</div>
+<div class="elementor-element elementor-element-9bf59b6 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child" data-id="9bf59b6" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+<div class="elementor-element elementor-element-fc232a3 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child" data-id="fc232a3" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+<div class="elementor-element elementor-element-5993047 elementor-widget__width-initial elementor-absolute e-transform elementor-widget elementor-widget-spacer" data-id="5993047" data-element_type="widget" data-settings="{&quot;_position&quot;:&quot;absolute&quot;,&quot;_transform_translateX_effect&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:-20,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:30,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_widescreen&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_laptop&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_tablet_extra&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_mobile_extra&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_mobile&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_widescreen&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_laptop&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_tablet_extra&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_mobile_extra&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_mobile&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]}}" data-widget_type="spacer.default">
+<div class="elementor-spacer">
+<div class="elementor-spacer-inner"> </div>
+</div>
+</div>
+<div class="elementor-element elementor-element-db0fe6f elementor-widget elementor-widget-heading" data-id="db0fe6f" data-element_type="widget" data-widget_type="heading.default">
+<h3 class="elementor-heading-title elementor-size-default">6 Mois</h3>
+</div>
+<div class="elementor-element elementor-element-7cffbdf elementor-widget elementor-widget-icon-box" data-id="7cffbdf" data-element_type="widget" data-widget_type="icon-box.default">
+<div class="elementor-icon-box-wrapper">
+<div class="elementor-icon-box-content">
+<h4 class="elementor-icon-box-title"><span> €44.99 </span></h4>
+<p class="elementor-icon-box-description">Offre Édition Silver</p>
+</div>
+</div>
+</div>
+</div>
+<div class="elementor-element elementor-element-9465337 elementor-align-center elementor-widget__width-inherit elementor-widget elementor-widget-button" data-id="9465337" data-element_type="widget" data-widget_type="button.default"><a href="#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjIzNjkiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D" id="btn-pre-6m" class="elementor-button elementor-button-link elementor-size-sm"> <span class="elementor-button-content-wrapper"> <span class="elementor-button-icon"> </span> <span class="elementor-button-text">Acheter Maintenant</span> </span> </a></div>
+<div class="elementor-element elementor-element-9ab3c80 elementor-widget elementor-widget-heading" data-id="9ab3c80" data-element_type="widget" data-widget_type="heading.default">
+<h3 class="elementor-heading-title elementor-size-default">Caractéristiques</h3>
+</div>
+<div class="elementor-element elementor-element-0d286ae elementor-list-item-link-inline elementor-align-left elementor-icon-list--layout-traditional elementor-widget elementor-widget-icon-list" data-id="0d286ae" data-element_type="widget" data-widget_type="icon-list.default">
+<ul class="elementor-icon-list-items">
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">+22,000 Chaînes</span></li>
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">+160,000 Films et Séries</span></li>
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">SD/HD/4K/8K</span></li>
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">Compatibilité totale</span></li>
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">Mises à jour gratuites</span></li>
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">Netflix,Disney,Apple et bien plus..</span></li>
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">AntiFreeze 10.0</span></li>
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">TV en Replay</span></li>
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">Assistance 24/7</span></li>
+</ul>
+</div>
+<div class="elementor-element elementor-element-1f35cb1 elementor-widget elementor-widget-image" data-id="1f35cb1" data-element_type="widget" data-widget_type="image.default"> </div>
+</div>
+<div class="elementor-element elementor-element-a155936 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child" data-id="a155936" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+<div class="elementor-element elementor-element-1d0df74 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child" data-id="1d0df74" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+<div class="elementor-element elementor-element-74114d9 elementor-widget__width-initial elementor-absolute e-transform elementor-widget elementor-widget-spacer" data-id="74114d9" data-element_type="widget" data-settings="{&quot;_position&quot;:&quot;absolute&quot;,&quot;_transform_translateX_effect&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:-20,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:30,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_widescreen&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_laptop&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_tablet_extra&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_mobile_extra&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateX_effect_mobile&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_widescreen&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_laptop&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_tablet_extra&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_mobile_extra&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_translateY_effect_mobile&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]}}" data-widget_type="spacer.default">
+<div class="elementor-spacer">
+<div class="elementor-spacer-inner"> </div>
+</div>
+</div>
+<div class="elementor-element elementor-element-eabc710 elementor-widget elementor-widget-heading" data-id="eabc710" data-element_type="widget" data-widget_type="heading.default">
+<h3 class="elementor-heading-title elementor-size-default">24 Mois</h3>
+</div>
+<div class="elementor-element elementor-element-a64102d elementor-widget elementor-widget-icon-box" data-id="a64102d" data-element_type="widget" data-widget_type="icon-box.default">
+<div class="elementor-icon-box-wrapper">
+<div class="elementor-icon-box-content">
+<h4 class="elementor-icon-box-title"><span> €74.99 </span></h4>
+<p class="elementor-icon-box-description">Offre Édition Diamond</p>
+</div>
+</div>
+</div>
+<div class="elementor-element elementor-element-68bdbce elementor-align-left elementor-absolute elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list" data-id="68bdbce" data-element_type="widget" data-settings="{&quot;_position&quot;:&quot;absolute&quot;}" data-widget_type="icon-list.default">
+<ul class="elementor-icon-list-items">
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> <i class="icon icon-diamond" aria-hidden="true"></i> </span> <span class="elementor-icon-list-text">Exceptionnelle</span></li>
+</ul>
+</div>
+</div>
+<div class="elementor-element elementor-element-bd7c0e8 elementor-align-center elementor-widget__width-inherit elementor-widget elementor-widget-button" data-id="bd7c0e8" data-element_type="widget" data-widget_type="button.default"><a href="#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjIzNjkiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D" id="btn-pre-24m" class="elementor-button elementor-button-link elementor-size-sm"> <span class="elementor-button-content-wrapper"> <span class="elementor-button-icon"> </span> <span class="elementor-button-text">Acheter Maintenant</span> </span> </a></div>
+<div class="elementor-element elementor-element-fda0d7a elementor-widget elementor-widget-heading" data-id="fda0d7a" data-element_type="widget" data-widget_type="heading.default">
+<h3 class="elementor-heading-title elementor-size-default">Caractéristiques</h3>
+</div>
+<div class="elementor-element elementor-element-e61552b elementor-list-item-link-inline elementor-align-left elementor-icon-list--layout-traditional elementor-widget elementor-widget-icon-list" data-id="e61552b" data-element_type="widget" data-widget_type="icon-list.default">
+<ul class="elementor-icon-list-items">
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">+22,000 Chaînes</span></li>
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">+160,000 Films et Séries</span></li>
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">SD/HD/4K/8K</span></li>
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">Compatibilité totale</span></li>
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">Mises à jour gratuites</span></li>
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">Netflix,Disney,Apple et bien plus..</span></li>
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">AntiFreeze 10.0</span></li>
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">TV en Replay</span></li>
+<li class="elementor-icon-list-item"><span class="elementor-icon-list-icon"> </span> <span class="elementor-icon-list-text">Assistance 24/7</span></li>
+</ul>
+</div>
+<div class="elementor-element elementor-element-f28df9d elementor-widget elementor-widget-image" data-id="f28df9d" data-element_type="widget" data-widget_type="image.default"> </div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="elementor-element elementor-element-717709a e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-parent" data-id="717709a" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+<div class="e-con-inner">
+<div class="elementor-element elementor-element-2069768 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no elementor-invisible e-con e-child" data-id="2069768" data-element_type="container" data-settings="{&quot;animation&quot;:&quot;fadeInUp&quot;}">
+<div class="elementor-element elementor-element-1985b09 elementor-widget elementor-widget-icon-box" data-id="1985b09" data-element_type="widget" data-widget_type="icon-box.default">
+<div class="elementor-icon-box-wrapper">
+<div class="elementor-icon-box-content">
+<h2 class="elementor-icon-box-title"><span> HAUTE QUALITÉ IPTV </span></h2>
+<p class="elementor-icon-box-description">Pourquoi choisir notre abonnement IPTV France ?</p>
+</div>
+</div>
+</div>
+<div class="elementor-element elementor-element-584d32c elementor-widget__width-inherit elementor-widget elementor-widget-image" data-id="584d32c" data-element_type="widget" data-widget_type="image.default"> </div>
+</div>
+<div class="elementor-element elementor-element-b3d423e e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no elementor-invisible e-con e-child" data-id="b3d423e" data-element_type="container" data-settings="{&quot;animation&quot;:&quot;fadeInUp&quot;}">
+<div class="elementor-element elementor-element-e1de781 elementor-widget elementor-widget-text-editor" data-id="e1de781" data-element_type="widget" data-widget_type="text-editor.default">
+<p>Avec Abonnement IPTV France, accédez instantanément à plus de 220 000 chaînes, films et séries en qualité HD &amp; 8K. Un service fiable, rapide et conçu pour répondre aux attentes de chaque IPTV abonné en France et en Europe.</p>
+</div>
+<div class="elementor-element elementor-element-c158532 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child" data-id="c158532" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+<div class="elementor-element elementor-element-02125c4 elementor-view-default elementor-widget elementor-widget-icon" data-id="02125c4" data-element_type="widget" data-widget_type="icon.default">
+<div class="elementor-icon-wrapper">
+<div class="elementor-icon"> </div>
+</div>
+</div>
+<div class="elementor-element elementor-element-d462122 elementor-widget elementor-widget-counter" data-id="d462122" data-element_type="widget" data-widget_type="counter.default">
+<div class="elementor-counter">
+<div class="elementor-counter-title">Qualité<br>IPTV</div>
+<div class="elementor-counter-number-wrapper"><span class="elementor-counter-number-prefix"></span> <span class="elementor-counter-number" data-duration="2000" data-to-value="100" data-from-value="0" data-delimiter=",">0</span> <span class="elementor-counter-number-suffix">%</span></div>
+</div>
+</div>
+<div class="elementor-element elementor-element-7fff655 elementor-widget__width-initial elementor-absolute elementor-widget elementor-widget-spacer" data-id="7fff655" data-element_type="widget" data-settings="{&quot;_position&quot;:&quot;absolute&quot;}" data-widget_type="spacer.default">
+<div class="elementor-spacer">
+<div class="elementor-spacer-inner"> </div>
+</div>
+</div>
+</div>
+<div class="elementor-element elementor-element-4223d9d e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child" data-id="4223d9d" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+<div class="elementor-element elementor-element-edf93da elementor-view-default elementor-widget elementor-widget-icon" data-id="edf93da" data-element_type="widget" data-widget_type="icon.default">
+<div class="elementor-icon-wrapper">
+<div class="elementor-icon"> </div>
+</div>
+</div>
+<div class="elementor-element elementor-element-55aa59f elementor-widget elementor-widget-counter" data-id="55aa59f" data-element_type="widget" data-widget_type="counter.default">
+<div class="elementor-counter">
+<div class="elementor-counter-title">Abonnés<br>Satisfaits</div>
+<div class="elementor-counter-number-wrapper"><span class="elementor-counter-number-prefix"></span> <span class="elementor-counter-number" data-duration="2000" data-to-value="31" data-from-value="0" data-delimiter=",">0</span> <span class="elementor-counter-number-suffix">k</span></div>
+</div>
+</div>
+<div class="elementor-element elementor-element-df3a9cc elementor-widget__width-initial elementor-absolute elementor-widget elementor-widget-spacer" data-id="df3a9cc" data-element_type="widget" data-settings="{&quot;_position&quot;:&quot;absolute&quot;}" data-widget_type="spacer.default">
+<div class="elementor-spacer">
+<div class="elementor-spacer-inner"> </div>
+</div>
+</div>
+</div>
+<div class="elementor-element elementor-element-a89f4c4 elementor-widget elementor-widget-heading" data-id="a89f4c4" data-element_type="widget" data-widget_type="heading.default">
+<h3 class="elementor-heading-title elementor-size-default">Pour profiter de votre IPTV abonnement France, commandez dès aujourd’hui et bénéficiez d’une activation immédiate et d’un support 7j/7.</h3>
+</div>
+</div>
+</div>
+</div>
+<div class="elementor-element elementor-element-16137cb e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-parent" data-id="16137cb" data-element_type="container">
+<div class="e-con-inner">
+<div class="elementor-element elementor-element-9294501 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child" data-id="9294501" data-element_type="container">
+<div class="elementor-element elementor-element-bcba027 elementor-widget elementor-widget-heading" data-id="bcba027" data-element_type="widget" data-widget_type="heading.default">
+<h2 class="elementor-heading-title elementor-size-default">Fonctionnalités Clés de notre services iptv</h2>
+</div>
+<div class="elementor-element elementor-element-536bc2e e-con-full e-grid wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child" data-id="536bc2e" data-element_type="container">
+<div class="elementor-element elementor-element-24df85e wpr-flip-box-anim-direction-left elementor-widget-tablet__width-initial wpr-flip-box-animation-flip wpr-flip-box-animation-3d-yes wpr-flip-box-front-align-center wpr-flip-box-back-align-center elementor-widget elementor-widget-wpr-flip-box" data-id="24df85e" data-element_type="widget" data-widget_type="wpr-flip-box.default">
+<div class="wpr-flip-box" data-trigger="hover">
+<div class="wpr-flip-box-item wpr-flip-box-front wpr-anim-timing-ease-default">
+<div class="wpr-flip-box-overlay"> </div>
+<div class="wpr-flip-box-content">
+<div class="wpr-flip-box-icon"> </div>
+<h3 class="wpr-flip-box-title">Compatibilité avec Tous Vos Appareils</h3>
+<div class="wpr-flip-box-description">
+<p><strong data-start="179" data-end="205">Abonnement IPTV France</strong> vous offre une solution complète et flexible. Compatible avec Android, iOS, Smart TV, PC, Mac et Box IPTV, notre service vous permet d’accéder à vos chaînes et contenus préférés partout et à tout moment. Que vous soyez à la maison ou en déplacement, profitez d’un <strong data-start="470" data-end="496">IPTV abonnement France</strong> sans contraintes, profitez du meilleur abonnement IPTV en France.</p>
+</div>
+</div>
+</div>
+<div class="wpr-flip-box-item wpr-flip-box-back wpr-anim-timing-ease-default">
+<div class="wpr-flip-box-overlay"> </div>
+<div class="wpr-flip-box-content">
+<div class="wpr-flip-box-description">
+<p><strong data-start="179" data-end="205">Abonnement IPTV France</strong> vous offre une solution complète et flexible. Compatible avec Android, iOS, Smart TV, PC, Mac et Box IPTV, notre service vous permet d’accéder à vos chaînes et contenus préférés partout et à tout moment. Que vous soyez à la maison ou en déplacement, profitez d’un <strong data-start="470" data-end="496">IPTV abonnement France</strong> sans contraintes.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="elementor-element elementor-element-b5d7a32 wpr-flip-box-anim-direction-left elementor-widget-tablet__width-initial wpr-flip-box-animation-flip wpr-flip-box-animation-3d-yes wpr-flip-box-front-align-center wpr-flip-box-back-align-center elementor-widget elementor-widget-wpr-flip-box" data-id="b5d7a32" data-element_type="widget" data-widget_type="wpr-flip-box.default">
+<div class="wpr-flip-box" data-trigger="hover">
+<div class="wpr-flip-box-item wpr-flip-box-front wpr-anim-timing-ease-default">
+<div class="wpr-flip-box-overlay"> </div>
+<div class="wpr-flip-box-content">
+<div class="wpr-flip-box-icon"> </div>
+<h3 class="wpr-flip-box-title">Qualité de Diffusion HD &amp; 4K Ultra Fluide</h3>
+<div class="wpr-flip-box-description">
+<p>Avec <strong data-start="576" data-end="591">France IPTV</strong>, profitez d’une diffusion exceptionnelle en HD et 8K. Nos serveurs optimisés garantissent une image claire, sans coupures ni latence, pour un plaisir de visionnage optimal sur Smart IPTV. Choisir le <strong data-start="776" data-end="804">meilleur abonnement IPTV</strong> signifie bénéficier d’une qualité irréprochable pour vos matchs, films et séries.</p>
+</div>
+</div>
+</div>
+<div class="wpr-flip-box-item wpr-flip-box-back wpr-anim-timing-ease-default">
+<div class="wpr-flip-box-overlay"> </div>
+<div class="wpr-flip-box-content">
+<div class="wpr-flip-box-description">
+<p>Avec <strong data-start="576" data-end="591">France IPTV</strong>, profitez d’une diffusion exceptionnelle en HD et 4K. Nos serveurs optimisés garantissent une image claire, sans coupures ni latence, pour un plaisir de visionnage optimal. Choisir le <strong data-start="776" data-end="804">meilleur abonnement IPTV</strong> signifie bénéficier d’une qualité irréprochable pour vos matchs, films et séries.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="elementor-element elementor-element-e38fa4a wpr-flip-box-anim-direction-left elementor-widget-tablet__width-initial wpr-flip-box-animation-flip wpr-flip-box-animation-3d-yes wpr-flip-box-front-align-center wpr-flip-box-back-align-center elementor-widget elementor-widget-wpr-flip-box" data-id="e38fa4a" data-element_type="widget" data-widget_type="wpr-flip-box.default">
+<div class="wpr-flip-box" data-trigger="hover">
+<div class="wpr-flip-box-item wpr-flip-box-front wpr-anim-timing-ease-default">
+<div class="wpr-flip-box-overlay"> </div>
+<div class="wpr-flip-box-content">
+<div class="wpr-flip-box-icon"> </div>
+<h3 class="wpr-flip-box-title">Interface Moderne et Ergonomique</h3>
+<div class="wpr-flip-box-description">
+<p>Notre <strong data-start="940" data-end="966">abonnement IPTV France</strong> met à votre disposition une interface simple, moderne et intuitive. Trouvez vos chaînes, explorez vos films et séries en quelques secondes grâce à l'application IPTV et organisez facilement vos favoris. Une expérience IPTV fluide, pensée pour tous les utilisateurs, débutants comme confirmés.</p>
+</div>
+</div>
+</div>
+<div class="wpr-flip-box-item wpr-flip-box-back wpr-anim-timing-ease-default">
+<div class="wpr-flip-box-overlay"> </div>
+<div class="wpr-flip-box-content">
+<div class="wpr-flip-box-description">
+<p>Notre <strong data-start="940" data-end="966">abonnement IPTV France</strong> met à votre disposition une interface simple, moderne et intuitive. Trouvez vos chaînes, explorez vos films et séries en quelques secondes et organisez facilement vos favoris. Une expérience IPTV fluide, pensée pour tous les utilisateurs, débutants comme confirmés.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="elementor-element elementor-element-d33048d wpr-flip-box-anim-direction-left elementor-widget-tablet__width-initial wpr-flip-box-animation-flip wpr-flip-box-animation-3d-yes wpr-flip-box-front-align-center wpr-flip-box-back-align-center elementor-widget elementor-widget-wpr-flip-box" data-id="d33048d" data-element_type="widget" data-widget_type="wpr-flip-box.default">
+<div class="wpr-flip-box" data-trigger="hover">
+<div class="wpr-flip-box-item wpr-flip-box-front wpr-anim-timing-ease-default">
+<div class="wpr-flip-box-overlay"> </div>
+<div class="wpr-flip-box-content">
+<div class="wpr-flip-box-icon"> </div>
+<h3 class="wpr-flip-box-title">Mode Multi-Écran et Expérience Familiale</h3>
+<div class="wpr-flip-box-description">
+<p>Avec <strong data-start="1293" data-end="1308">France IPTV</strong>, partagez votre service IPTV fiable sur plusieurs écrans en même temps. Idéal pour les familles, chaque <strong data-start="1401" data-end="1416">IPTV abonné</strong> peut profiter de son contenu préféré, que ce soit le sport, le cinéma ou les séries TV. Nos <strong data-start="1509" data-end="1539">meilleurs abonnements IPTV</strong> garantissent une expérience conviviale et adaptée à tous vos besoins.</p>
+</div>
+</div>
+</div>
+<div class="wpr-flip-box-item wpr-flip-box-back wpr-anim-timing-ease-default">
+<div class="wpr-flip-box-overlay"> </div>
+<div class="wpr-flip-box-content">
+<div class="wpr-flip-box-description">
+<p>Avec <strong data-start="1293" data-end="1308">France IPTV</strong>, partagez votre service sur plusieurs écrans en même temps. Idéal pour les familles, chaque <strong data-start="1401" data-end="1416">IPTV abonné</strong> peut profiter de son contenu préféré, que ce soit le sport, le cinéma ou les séries TV. Nos <strong data-start="1509" data-end="1539">meilleurs abonnements IPTV</strong> garantissent une expérience conviviale et adaptée à tous vos besoins.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="elementor-element elementor-element-0094b26 e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-parent" data-id="0094b26" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+<div class="e-con-inner">
+<div class="elementor-element elementor-element-aa1689c e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child" data-id="aa1689c" data-element_type="container">
+<div class="elementor-element elementor-element-ccbc4ac e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child" data-id="ccbc4ac" data-element_type="container">
+<div class="e-con-inner">
+<div class="elementor-element elementor-element-cc7afcb elementor-invisible elementor-widget elementor-widget-heading" data-id="cc7afcb" data-element_type="widget" data-settings="{&quot;_animation&quot;:&quot;fadeInUp&quot;,&quot;_animation_delay&quot;:200}" data-widget_type="heading.default">
+<div class="elementor-heading-title elementor-size-default">Blog</div>
+</div>
+<div class="elementor-element elementor-element-8a3a2a3 elementor-widget elementor-widget-icon-box" data-id="8a3a2a3" data-element_type="widget" data-widget_type="icon-box.default">
+<div class="elementor-icon-box-wrapper">
+<div class="elementor-icon-box-content">
+<h2 class="elementor-icon-box-title"><span> Découvrez nos derniers articles sur le monde de l’IPTV </span></h2>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="elementor-element elementor-element-33e7462 elementor-grid-4 elementor-grid-tablet_extra-3 elementor-grid-tablet-2 elementor-grid-mobile-1 elementor-widget elementor-widget-loop-grid" data-id="33e7462" data-element_type="widget" data-settings="{&quot;template_id&quot;:408,&quot;columns&quot;:4,&quot;columns_tablet_extra&quot;:3,&quot;_skin&quot;:&quot;post&quot;,&quot;columns_tablet&quot;:&quot;2&quot;,&quot;columns_mobile&quot;:&quot;1&quot;,&quot;edit_handle_selector&quot;:&quot;[data-elementor-type=\&quot;loop-item\&quot;]&quot;,&quot;row_gap&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;row_gap_widescreen&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;row_gap_laptop&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;row_gap_tablet_extra&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;row_gap_tablet&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;row_gap_mobile_extra&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;row_gap_mobile&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]}}" data-widget_type="loop-grid.post">
+<div class="elementor-widget-container">
+<div class="elementor-loop-container elementor-grid" role="list">
+<div class="elementor elementor-408 e-loop-item e-loop-item-1 post-1 post type-post status-publish format-standard has-post-thumbnail hentry category-uncategorized ast-article-single" data-elementor-type="loop-item" data-elementor-id="408" data-elementor-post-type="elementor_library" data-custom-edit-handle="1"><a href="https://abonnements-iptv-france.fr/hello-world/" class="elementor-element elementor-element-9286c5c e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-parent" data-id="9286c5c" data-element_type="container">
+<div class="e-con-inner">
+<div class="elementor-element elementor-element-19696ac elementor-flip-box--effect-zoom-in elementor-widget-tablet__width-inherit elementor-widget-mobile__width-initial e-transform elementor-invisible elementor-widget elementor-widget-flip-box" data-id="19696ac" data-element_type="widget" data-settings="{&quot;_transform_skewX_effect_hover&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:-3,&quot;sizes&quot;:[]},&quot;_animation&quot;:&quot;fadeInUp&quot;,&quot;_animation_delay&quot;:800,&quot;_transform_skewX_effect_hover_widescreen&quot;:{&quot;unit&quot;:&quot;deg&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_skewX_effect_hover_laptop&quot;:{&quot;unit&quot;:&quot;deg&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_skewX_effect_hover_tablet_extra&quot;:{&quot;unit&quot;:&quot;deg&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_skewX_effect_hover_tablet&quot;:{&quot;unit&quot;:&quot;deg&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_skewX_effect_hover_mobile_extra&quot;:{&quot;unit&quot;:&quot;deg&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_skewX_effect_hover_mobile&quot;:{&quot;unit&quot;:&quot;deg&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_skewY_effect_hover&quot;:{&quot;unit&quot;:&quot;px&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_skewY_effect_hover_widescreen&quot;:{&quot;unit&quot;:&quot;deg&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_skewY_effect_hover_laptop&quot;:{&quot;unit&quot;:&quot;deg&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_skewY_effect_hover_tablet_extra&quot;:{&quot;unit&quot;:&quot;deg&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_skewY_effect_hover_tablet&quot;:{&quot;unit&quot;:&quot;deg&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_skewY_effect_hover_mobile_extra&quot;:{&quot;unit&quot;:&quot;deg&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]},&quot;_transform_skewY_effect_hover_mobile&quot;:{&quot;unit&quot;:&quot;deg&quot;,&quot;size&quot;:&quot;&quot;,&quot;sizes&quot;:[]}}" data-widget_type="flip-box.default">
+<div class="elementor-flip-box" tabindex="0">
+<div class="elementor-flip-box__layer elementor-flip-box__front">
+<div class="elementor-flip-box__layer__overlay">
+<div class="elementor-flip-box__layer__inner">
+<div class="elementor-icon-wrapper elementor-view-default">
+<div class="elementor-icon"> </div>
+</div>
+</div>
+</div>
+</div>
+<div class="elementor-flip-box__layer elementor-flip-box__back">
+<div class="elementor-flip-box__layer__overlay">
+<div class="elementor-flip-box__layer__inner">
+<div class="elementor-flip-box__layer__title">Hello world! Découvrez les avantages de l'abonnement IPTV premium.</div>
+<div class="elementor-flip-box__layer__description">
+<p>Welcome to WordPress. This is your first post. Edit or delete it, then start writing about your experience with l'application IPTV.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</a></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="faq" class="elementor-element elementor-element-62a53c2 e-flex e-con-boxed wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-parent" data-id="62a53c2" data-element_type="container">
+<div class="e-con-inner">
+<div class="elementor-element elementor-element-9113d33 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no elementor-invisible e-con e-child" data-id="9113d33" data-element_type="container" data-settings="{&quot;animation&quot;:&quot;fadeInLeft&quot;}">
+<div class="elementor-element elementor-element-cdac047 elementor-widget elementor-widget-heading" data-id="cdac047" data-element_type="widget" data-widget_type="heading.default">
+<div class="elementor-heading-title elementor-size-default">Quelle est votre question ?</div>
+</div>
+<div class="elementor-element elementor-element-0ece12a elementor-widget elementor-widget-icon-box" data-id="0ece12a" data-element_type="widget" data-widget_type="icon-box.default">
+<div class="elementor-icon-box-wrapper">
+<div class="elementor-icon-box-content">
+<h2 class="elementor-icon-box-title"><span> Voici les principales préoccupations de nos utilisateurs </span></h2>
+<p class="elementor-icon-box-description">Chez France IPTV, nous savons que vous pouvez avoir des questions avant de choisir votre abonnement. C’est pourquoi nous avons regroupé ici les réponses aux demandes les plus fréquentes afin de vous aider à profiter pleinement de notre service IPTV en toute simplicité.</p>
+</div>
+</div>
+</div>
+<div class="elementor-element elementor-element-983b56b elementor-widget elementor-widget-accordion" data-id="983b56b" data-element_type="widget" data-widget_type="accordion.default">
+<div class="elementor-accordion">
+<div class="elementor-accordion-item">
+<div id="elementor-tab-title-1591" class="elementor-tab-title" role="button" data-tab="1" aria-controls="elementor-tab-content-1591" aria-expanded="false"><span class="elementor-accordion-icon elementor-accordion-icon-right" aria-hidden="true"> <span class="elementor-accordion-icon-closed"></span> <span class="elementor-accordion-icon-opened"></span> </span> <a class="elementor-accordion-title">Fournissez-vous l’IPTV en France ?</a></div>
+<div id="elementor-tab-content-1591" class="elementor-tab-content elementor-clearfix" role="region" data-tab="1" aria-labelledby="elementor-tab-title-1591">
+<p>Oui, nous proposons des <strong data-start="206" data-end="233">abonnements IPTV France</strong> avec des milliers de chaînes TV en direct, films et séries en HD/8K. Notre service est compatible avec tous les appareils. <strong data-start="337" data-end="372">Smart TV, Android, iOS, Windows</strong> et bien plus.</p>
+</div>
+</div>
+<div class="elementor-accordion-item">
+<div id="elementor-tab-title-1592" class="elementor-tab-title" role="button" data-tab="2" aria-controls="elementor-tab-content-1592" aria-expanded="false"><span class="elementor-accordion-icon elementor-accordion-icon-right" aria-hidden="true"> <span class="elementor-accordion-icon-closed"></span> <span class="elementor-accordion-icon-opened"></span> </span> <a class="elementor-accordion-title">Combien de temps faut-il pour activer mon abonnement IPTV ?</a></div>
+<div id="elementor-tab-content-1592" class="elementor-tab-content elementor-clearfix" role="region" data-tab="2" aria-labelledby="elementor-tab-title-1592">
+<p>L’activation est <strong data-start="483" data-end="496">immédiate</strong> après le paiement. Vous recevrez vos identifiants par e-mail en quelques minutes afin de commencer à regarder vos programmes sans attendre.</p>
+</div>
+</div>
+<div class="elementor-accordion-item">
+<div id="elementor-tab-title-1593" class="elementor-tab-title" role="button" data-tab="3" aria-controls="elementor-tab-content-1593" aria-expanded="false"><span class="elementor-accordion-icon elementor-accordion-icon-right" aria-hidden="true"> <span class="elementor-accordion-icon-closed"></span> <span class="elementor-accordion-icon-opened"></span> </span> <a class="elementor-accordion-title">Quels moyens de paiement acceptez-vous ?</a></div>
+<div id="elementor-tab-content-1593" class="elementor-tab-content elementor-clearfix" role="region" data-tab="3" aria-labelledby="elementor-tab-title-1593">
+<p>Nous acceptons les paiements sécurisés par <strong data-start="741" data-end="785">carte bancaire, PayPal, Bank Transfer..</strong> Toutes les transactions sont cryptées pour garantir votre sécurité.</p>
+</div>
+</div>
+<div class="elementor-accordion-item">
+<div id="elementor-tab-title-1594" class="elementor-tab-title" role="button" data-tab="4" aria-controls="elementor-tab-content-1594" aria-expanded="false"><span class="elementor-accordion-icon elementor-accordion-icon-right" aria-hidden="true"> <span class="elementor-accordion-icon-closed"></span> <span class="elementor-accordion-icon-opened"></span> </span> <a class="elementor-accordion-title">Puis-je tester le service IPTV avant d’acheter ?</a></div>
+<div id="elementor-tab-content-1594" class="elementor-tab-content elementor-clearfix" role="region" data-tab="4" aria-labelledby="elementor-tab-title-1594">
+<p>Oui ! Nous proposons un <strong data-start="948" data-end="970">essai IPTV gratuit</strong> afin que vous puissiez tester la qualité des chaînes, films et séries avant de choisir votre formule.</p>
+</div>
+</div>
+<div class="elementor-accordion-item">
+<div id="elementor-tab-title-1595" class="elementor-tab-title" role="button" data-tab="5" aria-controls="elementor-tab-content-1595" aria-expanded="false"><span class="elementor-accordion-icon elementor-accordion-icon-right" aria-hidden="true"> <span class="elementor-accordion-icon-closed"></span> <span class="elementor-accordion-icon-opened"></span> </span> <a class="elementor-accordion-title">Combien d’appareils puis-je utiliser avec mon abonnement ?</a></div>
+<div id="elementor-tab-content-1595" class="elementor-tab-content elementor-clearfix" role="region" data-tab="5" aria-labelledby="elementor-tab-title-1595">
+<p>Chaque abonnement fonctionne sur <strong data-start="1194" data-end="1224">un seul appareil à la fois pour profiter de votre abonnement IPTV.</strong>. Si vous souhaitez utiliser plusieurs écrans simultanément, nous proposons des <strong data-start="1304" data-end="1334">formules d'abonnement IPTV pas cher.<a href="https://abonnements-iptv-france.fr/tarifs-abonnement-iptv-france/"> multi-écrans IPTV</a></strong> avec un léger supplément pour un décodeur IPTV.</p>
+</div>
+</div>
+<div class="elementor-accordion-item">
+<div id="elementor-tab-title-1596" class="elementor-tab-title" role="button" data-tab="6" aria-controls="elementor-tab-content-1596" aria-expanded="false"><span class="elementor-accordion-icon elementor-accordion-icon-right" aria-hidden="true"> <span class="elementor-accordion-icon-closed"></span> <span class="elementor-accordion-icon-opened"></span> </span> <a class="elementor-accordion-title">Offrez-vous un service d’assistance ?</a></div>
+<div id="elementor-tab-content-1596" class="elementor-tab-content elementor-clearfix" role="region" data-tab="6" aria-labelledby="elementor-tab-title-1596">
+<p>Oui, notre <strong data-start="1430" data-end="1478">support client est disponible 24h/24 et 7j/7</strong> par e-mail, chat en direct et WhatsApp pour vous aider avec l’installation, la configuration et le dépannage.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="elementor-element elementor-element-a95e3c7 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no elementor-invisible e-con e-child" data-id="a95e3c7" data-element_type="container" data-settings="{&quot;animation&quot;:&quot;fadeInRight&quot;}">
+<div class="elementor-element elementor-element-89f4337 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child" data-id="89f4337" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}"> </div>
+<div class="elementor-element elementor-element-8322f54 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child" data-id="8322f54" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+<div class="elementor-element elementor-element-dc3fa9a elementor-widget elementor-widget-counter" data-id="dc3fa9a" data-element_type="widget" data-widget_type="counter.default">
+<div class="elementor-counter">
+<div class="elementor-counter-title">Cool Number</div>
+<div class="elementor-counter-number-wrapper"><span class="elementor-counter-number-prefix">+</span> <span class="elementor-counter-number" data-duration="2000" data-to-value="31" data-from-value="0" data-delimiter=",">0</span> <span class="elementor-counter-number-suffix">k</span></div>
+</div>
+</div>
+<div class="elementor-element elementor-element-75fd125 elementor-widget elementor-widget-heading" data-id="75fd125" data-element_type="widget" data-widget_type="heading.default">
+<div class="elementor-heading-title elementor-size-default">Clients satisfaits</div>
+</div>
+</div>
+<div class="elementor-element elementor-element-66b7079 e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child" data-id="66b7079" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+<div class="elementor-element elementor-element-6e5fa8f elementor-widget__width-initial elementor-widget elementor-widget-spacer" data-id="6e5fa8f" data-element_type="widget" data-widget_type="spacer.default">
+<div class="elementor-spacer">
+<div class="elementor-spacer-inner"> </div>
+</div>
+</div>
+<div class="elementor-element elementor-element-6938c0c elementor-widget elementor-widget-heading" data-id="6938c0c" data-element_type="widget" data-widget_type="heading.default">
+<h3 class="elementor-heading-title elementor-size-default">Abonnement IPTV France – Films, Séries &amp; Sports en Direct Laissez-nous vous offrir le meilleur divertissement HD &amp; 4K</h3>
+</div>
+</div>
+<div class="elementor-element elementor-element-6fed48d e-con-full e-flex wpr-particle-no wpr-jarallax-no wpr-parallax-no wpr-sticky-section-no e-con e-child" data-id="6fed48d" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}"> </div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</article>

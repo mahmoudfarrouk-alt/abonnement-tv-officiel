@@ -1,0 +1,161 @@
+Tu es un expert en développement web, SEO, UX/UI, et marketing digital.
+Crée-moi un site web complet, professionnel et moderne, en langue française, pour vendre des abonnements IPTV.
+Le site doit être rapide, responsive, sécurisé et optimisé pour le SEO.
+Cible les mots-clés : “abonnement IPTV”, “IPTV France”, “IPTV Smarters Pro”.
+
+🎨 Objectifs & exigences
+🔹 1. Style & Design
+
+Design moderne, premium, épuré.
+
+UI/UX professionnel (style Apple / SaaS).
+
+Couleurs : bleu royal + blanc + gris foncé.
+
+Sections bien espacées, animations légères.
+
+Utiliser Tailwind CSS ou Bootstrap.
+
+Logo simple style “IPTV France”.
+
+🔹 2. Pages à créer (obligatoires)
+Accueil (Home)
+
+Hero section avec titre + CTA “Commander maintenant”.
+
+Mise en avant des avantages IPTV : stabilité, qualité 4K, support 24/7.
+
+Bloc “Nos Formules” (1 mois / 3 mois / 6 mois / 12 mois).
+
+FAQ optimisée SEO.
+
+Témoignages clients.
+
+Section “Compatible avec” : Smart TV, Android, iOS, Fire Stick, PC, IPTV Smarters Pro, etc.
+
+Page : Abonnements
+
+Table claire des forfaits.
+
+CTA “Commander”.
+
+Descriptions optimisées SEO pour :
+
+abonnement iptv
+
+iptv france
+
+iptv smarters pro
+
+Page : Comment installer IPTV
+
+Guide détaillé + images.
+
+Tutoriels :
+
+IPTV Smarters Pro
+
+Smart IPTV
+
+TiviMate
+
+Android TV
+
+iPhone/iPad
+
+Fire Stick
+
+Samsung / LG TV
+
+Optimisation SEO : “installer IPTV sur…”.
+
+Page : Test IPTV Gratuit
+
+Formulaire (nom, email, appareil).
+
+Automatisation possible (placeholder).
+
+Page : Contact
+
+Formulaire de contact + WhatsApp + email.
+
+Pages légales obligatoires
+
+Créer le texte complet :
+
+Mentions légales
+
+Conditions générales d'utilisation (CGU)
+
+Termes & Conditions
+
+Politique de confidentialité (RGPD)
+
+Politique de remboursement
+
+Politique DMCA (pour éviter suspension)
+
+Avertissement :
+“Nous ne vendons aucun contenu protégé. Nous fournissons un service technique.”
+
+🔹 3. Structure technique
+
+HTML5 + Tailwind CSS ou Bootstrap 5
+
+JavaScript moderne
+
+Fichiers séparés :
+/index.html, /css/style.css, /js/main.js, /pages/...
+
+Compatible SEO Google (Mobile First)
+
+🔹 4. SEO Avancé
+
+Titres H1/H2 optimisés mots-clés.
+
+Meta-title & meta-description unique pour chaque page.
+
+Open Graph prêt pour réseaux sociaux.
+
+Sitemap + robots.txt autorisé.
+
+URL propres :
+/abonnements, /installation-iptv, /contact, etc.
+
+🔹 5. Contenu SEO à inclure
+
+Intégrer ces phrases naturellement :
+
+“Meilleur abonnement IPTV en France”
+
+“Service IPTV stable et rapide”
+
+“Compatible avec IPTV Smarters Pro”
+
+“Abonnement IPTV haute qualité 4K”
+
+“IPTV France 2025”
+
+🔹 6. Fonctionnalités optionnelles
+
+Bouton WhatsApp flottant
+
+Système de commande (sans backend réel, juste interface)
+
+Intégration Stripe (placeholder)
+
+Animations scroll
+
+🔥 Livrable attendu
+
+Génère :
+
+Tous les fichiers HTML, CSS, JS.
+
+Tous les textes rédigés en français, uniques et optimisés SEO.
+
+Un design complet, propre et moderne.
+
+Un site 100 % responsive.
+
+Tous les pages légales complètes.
